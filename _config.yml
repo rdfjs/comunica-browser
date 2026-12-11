@@ -1,0 +1,3 @@
+# Source maps would push the site past the 1 GB GitHub Pages limit.
+exclude:
+  - "*.map"
